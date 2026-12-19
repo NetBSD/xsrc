@@ -1,4 +1,4 @@
-#	$NetBSD: Makefile,v 1.46 2026/12/19 22:57:18 gutteridge Exp $
+#	$NetBSD: Makefile,v 1.47 2026/12/19 23:00:08 gutteridge Exp $
 #
 # Targets & Variables
 #
@@ -23,7 +23,7 @@
 #
 # cleandir distclean: Remove all generated files from under xsrc.
 #
-# clean: Remove object files, but keep imake generated makefiles.
+# clean: Remove object files.
 
 .include <bsd.own.mk>
 
